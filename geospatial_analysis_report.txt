@@ -1,0 +1,39 @@
+
+GEOSPATIAL DATA ANALYSIS REPORT
+========================================
+
+DATASET INFORMATION
+----------------------------------------
+Total Location Records: 300
+Total Cities: 10
+Total States: 7
+
+GEOGRAPHIC ANALYSIS
+----------------------------------------
+Average Distance from City Centre:
+5.17 km
+
+BUSINESS ANALYSIS
+----------------------------------------
+Total Orders: 2302
+Total Revenue: Rs. 2,563,148.00
+
+TOP PERFORMING LOCATIONS
+----------------------------------------
+City with Most Location Records: Chennai
+State with Most Location Records: Tamil Nadu
+
+CONCLUSION
+----------------------------------------
+The analysis explores geographic customer distribution,
+city-wise activity, state-wise performance, orders,
+revenue, and distance from city centres.
+
+These findings can help businesses understand regional
+customer activity and identify areas for further analysis.
+
+DATASET NOTE
+----------------------------------------
+This project uses synthetically generated geographic
+sample data for educational and demonstration purposes.
+It does not contain actual customer location records.
